@@ -1,111 +1,21 @@
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Formulario para reportar animales rescatados">
-    <title>Reportar rescate | Rescate y Adopción</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sistema de control de rescate y adopción animal">
+  <title>Reportar rescate | Rescate y Adopción</title>
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-
-    <header>
-        <h1>Registro de animales rescatados</h1>
-
-        <nav aria-label="Navegación principal">
-            <ul>
-                <li><a href="index.html">Inicio</a></li>
-                <li><a href="reportar.html" aria-current="page">Reportar rescate</a></li>
-                <li><a href="rescates.html">Ver rescates</a></li>
-            </ul>
-        </nav>
-    </header>
-
-    <main>
-        <section>
-            <h2>Formulario de reporte</h2>
-            <p>Complete los siguientes campos para reportar un animal rescatado.</p>
-
-            <form action="#" method="get">
-
-                <fieldset>
-                    <legend>Información del animal</legend>
-
-                    <label for="nombre">Nombre del animal:</label>
-                    <input type="text" id="nombre" name="nombre"
-                           maxlength="50" required>
-                    <br><br>
-
-                    <label for="tipo">Tipo de animal:</label>
-                    <select id="tipo" name="tipo" required>
-                        <option value="">Seleccione una opción</option>
-                        <option value="Perro">Perro</option>
-                        <option value="Gato">Gato</option>
-                        <option value="Otro">Otro</option>
-                    </select>
-                    <br><br>
-
-                    <label for="edad">Edad aproximada:</label>
-                    <input type="number" id="edad" name="edad"
-                           min="0" max="50" required>
-                    <br><br>
-
-                    <label for="estado">Estado del animal:</label>
-                    <select id="estado" name="estado" required>
-                        <option value="">Seleccione una opción</option>
-                        <option value="Bueno">Bueno</option>
-                        <option value="Herido">Herido</option>
-                        <option value="Delicado">Delicado</option>
-                    </select>
-                </fieldset>
-
-                <fieldset>
-                    <legend>Información del rescate</legend>
-
-                    <label for="fecha">Fecha del rescate:</label>
-                    <input type="date" id="fecha" name="fecha" required>
-                    <br><br>
-
-                    <label for="ubicacion">Lugar del rescate:</label>
-                    <input type="text" id="ubicacion" name="ubicacion"
-                           maxlength="100" required>
-                    <br><br>
-
-                    <label for="descripcion">Descripción del rescate:</label>
-                    <textarea id="descripcion" name="descripcion"
-                              rows="5" maxlength="500" required></textarea>
-                </fieldset>
-
-                <fieldset>
-                    <legend>Datos de la persona que reporta</legend>
-
-                    <label for="reportante">Nombre completo:</label>
-                    <input type="text" id="reportante" name="reportante"
-                           maxlength="100" required>
-                    <br><br>
-
-                    <label for="telefono">Número de contacto:</label>
-                    <input type="tel" id="telefono" name="telefono"
-                           pattern="[0-9]{10}"
-                           title="Ingrese un número de 10 dígitos"
-                           required>
-                    <br><br>
-
-                    <label for="correo">Correo electrónico:</label>
-                    <input type="email" id="correo" name="correo" required>
-                </fieldset>
-
-                <button type="submit">Enviar reporte</button>
-                <button type="reset">Limpiar formulario</button>
-
-            </form>
-        </section>
-    </main>
-
-    <footer>
-        <p>&copy; 2026 Sistema de Control de Rescate y Adopción.</p>
-    </footer>
-
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">RA</span><span>Rescate y Adopción<small>Sistema de control animal</small></span></a>
+      <nav aria-label="Navegación principal"><a href="index.html">Inicio</a><a href="reportar.html" aria-current="page">Reportar rescate</a><a href="rescates.html">Ver rescates</a></nav>
+    </div>
+  </header>
+  <main id="contenido" class="shell"><section class="page-intro"><span class="eyebrow">Registro</span><h1>Registro de animales rescatados</h1><p>Complete los campos para reportar un animal rescatado. Utilice datos de prueba: este prototipo no almacena reportes.</p></section><section class="panel form-panel"><h2>Formulario de reporte</h2><form action="reportar.html" method="get"><fieldset><legend>Información del animal</legend><div class="form-grid"><div class="field"><label for="nombre">Nombre del animal</label><input class="control" id="nombre" name="nombre" type="text" maxlength="50" required></div><div class="field"><label for="tipo">Tipo de animal</label><select class="control" id="tipo" name="tipo" required><option value="">Seleccione una opción</option><option>Perro</option><option>Gato</option><option>Otro</option></select></div><div class="field"><label for="edad">Edad aproximada</label><input class="control" id="edad" name="edad" type="number" min="0" max="50" required></div><div class="field"><label for="estado">Estado del animal</label><select class="control" id="estado" name="estado" required><option value="">Seleccione una opción</option><option>Bueno</option><option>Herido</option><option>Delicado</option></select></div></div></fieldset><fieldset><legend>Información del rescate</legend><div class="form-grid"><div class="field"><label for="fecha">Fecha del rescate</label><input class="control" id="fecha" name="fecha" type="date"  required></div><div class="field"><label for="ubicacion">Lugar del rescate</label><input class="control" id="ubicacion" name="ubicacion" type="text" maxlength="100" required></div><div class="field"><label for="descripcion">Descripción del rescate</label><textarea class="control" id="descripcion" name="descripcion" rows="5" maxlength="500" required></textarea></div></div></fieldset><fieldset><legend>Datos de la persona que reporta</legend><div class="form-grid"><div class="field"><label for="reportante">Nombre completo</label><input class="control" id="reportante" name="reportante" type="text" maxlength="100" autocomplete="name" required></div><div class="field"><label for="telefono">Número de contacto</label><input class="control" id="telefono" name="telefono" type="tel" pattern="[0-9]{10}" title="Ingrese un número de 10 dígitos" autocomplete="tel" required></div><div class="field"><label for="correo">Correo electrónico</label><input class="control" id="correo" name="correo" type="email" autocomplete="email" required></div></div></fieldset><div class="actions"><button class="btn btn--primary" type="submit">Enviar reporte de prueba</button><a class="btn btn--secondary" href="rescates.html">Ver rescates</a><button class="btn btn--danger" type="reset">Limpiar formulario</button></div></form></section></main>
+  <footer class="site-footer"><div class="shell">&copy; 2026 Sistema de Control de Rescate y Adopción.</div></footer>
 </body>
 </html>

@@ -1,0 +1,102 @@
+/* 1. Variables corporativas y modelo de cajas */
+:root {
+  --color-primary: #a84210;
+  --color-secondary: #203a59;
+  --color-success: #246746;
+  --color-error: #a6263a;
+  --color-warning: #805400;
+  --surface: #fff;
+  --background: #f4f6fa;
+  --text: #17283c;
+  --muted: #536274;
+  --border: #d8e0eb;
+  --radius: 14px;
+  --shadow: 0 5px 18px rgba(32,58,89,.09);
+  --font: system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; background: var(--background); color: var(--text); font: 1rem/1.55 var(--font); }
+h1,h2,h3,p { margin: 0 0 .7rem; }
+h1 { font-size: clamp(1.8rem, 3.7vw, 3.1rem); line-height: 1.12; }
+h2 { font-size: 1.5rem; line-height: 1.25; }
+h3 { font-size: 1.13rem; }
+a { color: var(--color-secondary); text-underline-offset: .2em; }
+:focus-visible { outline: 3px solid #b25d16; outline-offset: 3px; }
+.skip { position: absolute; left: 1rem; top: -6rem; background: white; padding: .7rem; z-index: 5; }
+.skip:focus { top: .5rem; }
+.shell { width: min(1160px, 100% - 2rem); margin-inline: auto; }
+/* 2. Estructura común */
+.site-header { background: var(--surface); border-bottom: 1px solid var(--border); }
+.header-inner, .brand, nav, .actions, .section-head, .animal-top { display: flex; align-items: center; gap: .8rem; }
+.header-inner { min-height: 76px; justify-content: space-between; padding-block: .8rem; flex-wrap: wrap; }
+.brand { text-decoration: none; font-weight: 750; line-height: 1.25; }
+.brand small { display: block; font-size: .75rem; font-weight: 400; color: var(--muted); }
+.brand-mark { background: var(--color-secondary); color: white; border-radius: 10px; padding: .6rem; }
+nav { flex-wrap: wrap; gap: .35rem; }
+nav a { text-decoration: none; padding: .65rem .85rem; border-radius: 7px; }
+nav a:hover, nav a[aria-current="page"] { background: #e9eef5; color: var(--color-secondary); }
+main { padding-block: 1.8rem 3rem; }
+.hero { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 1.5rem; padding: clamp(1.2rem, 4vw, 3rem); background: var(--color-secondary); color: white; border-radius: var(--radius); }
+.hero p { color: #e1e9f2; max-width: 48ch; }
+.hero-aside { display: flex; flex-direction: column; justify-content: center; background: #304c6b; border: 1px solid #6d829b; border-radius: 12px; padding: 1.3rem; }
+.hero-aside strong { font-size: 3.6rem; line-height: 1.2; }
+.hero-aside hr { width: 100%; border: 0; border-top: 1px solid #8497ad; }
+.eyebrow { display: block; font-size: .75rem; font-weight: 750; letter-spacing: .08em; text-transform: uppercase; margin-bottom: .65rem; color: var(--color-primary); }
+.hero .eyebrow { color: #ffd1b0; }
+.section { margin-top: 1.8rem; }
+.section-head { justify-content: space-between; flex-wrap: wrap; margin-bottom: .6rem; }
+.page-intro { padding: 1rem 0; max-width: 800px; }
+.panel, .animal-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow); padding: 1.2rem; min-width: 0; }
+.card-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .85rem; }
+.demo-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1rem; margin-top: 1rem; }
+/* 3. Botones: clase común y variantes */
+.actions { flex-wrap: wrap; margin-top: 1rem; }
+.btn { display: inline-flex; align-items: center; justify-content: center; padding: .7rem 1rem; min-height: 44px; border: 1px solid transparent; border-radius: 8px; font: inherit; font-weight: 650; text-decoration: none; cursor: pointer; }
+.btn--primary { background: var(--color-primary); color: white; }
+.btn--secondary { background: var(--color-secondary); color: white; }
+.btn--danger { background: var(--color-error); color: white; }
+.btn--light { background: white; color: var(--color-secondary); }
+.btn:hover { filter: brightness(.88); }
+.btn:focus { outline: 3px solid #b25d16; outline-offset: 3px; }
+.hero .btn:focus { outline-color: #ffd1b0; }
+/* 4. Formularios y selectores de foco */
+label { display: block; font-weight: 600; margin-bottom: .35rem; }
+.control { display: block; width: 100%; min-width: 0; min-height: 44px; padding: .65rem .8rem; margin-bottom: .8rem; border: 1px solid #8391a2; border-radius: 8px; background: white; color: var(--text); font: inherit; }
+.control:focus { border-color: var(--color-secondary); outline: 2px solid var(--color-secondary); outline-offset: 2px; }
+textarea.control { resize: vertical; }
+fieldset { min-width: 0; margin: 1rem 0; padding: 1rem; border: 1px solid var(--border); border-radius: 10px; }
+legend { font-weight: 700; color: var(--color-secondary); padding-inline: .4rem; }
+.form-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: .5rem 1rem; }
+.field:has(textarea) { grid-column: 1 / -1; }
+/* 5. Tarjetas, badges y muestras de color */
+.animal-icon { display: grid; place-items: center; width: 42px; height: 42px; flex: none; border-radius: 10px; background: #e9eef5; color: var(--color-secondary); font-weight: 800; }
+.animal-top p, .location, .muted { color: var(--muted); }
+.animal-top h3, .animal-top p { margin-bottom: .15rem; }
+.location { margin-block: 1rem; font-size: .9rem; }
+.badge { display: inline-block; max-width: 100%; padding: .3rem .65rem; border-radius: 999px; font-size: .82rem; font-weight: 700; }
+.badge--high { background: #fbe4e9; color: var(--color-error); }
+.badge--medium, .badge--warning { background: #fff0c7; color: var(--color-warning); }
+.badge--low, .badge--success { background: #dff3e7; color: var(--color-success); }
+.badge--info { background: #e1eaf7; color: var(--color-secondary); }
+.badge-list p { display: flex; align-items: center; gap: .7rem; }
+.swatches { display: grid; grid-template-columns: repeat(5,minmax(0,1fr)); gap: .6rem; }
+.swatches small, .swatches strong { display: block; overflow-wrap: anywhere; }
+.swatch { display: block; height: 44px; border-radius: 7px; margin-bottom: .35rem; }
+.primary { background: var(--color-primary); } .secondary { background: var(--color-secondary); }
+.success { background: var(--color-success); } .error { background: var(--color-error); } .warning { background: var(--color-warning); }
+/* 6. Tabla y adaptación a pantalla */
+.table-wrap { overflow-x: auto; margin-bottom: 1rem; }
+table { border-collapse: collapse; width: 100%; min-width: 640px; text-align: left; }
+caption { text-align: left; font-weight: 600; padding: .6rem 0; }
+th,td { padding: .75rem; border-bottom: 1px solid var(--border); }
+thead { background: var(--color-secondary); color: white; }
+tbody tr:nth-child(even) { background: #f0f4f8; }
+.site-footer { background: #e5ebf2; padding: 1.2rem 0; color: var(--color-secondary); }
+@media (max-width: 900px) { .card-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+@media (max-width: 620px) {
+  .hero, .card-grid, .demo-grid, .form-grid { grid-template-columns: minmax(0,1fr); }
+  .header-inner, nav { align-items: stretch; flex-direction: column; }
+  .swatches { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .panel { padding: .9rem; }
+  .actions .btn { flex: 1 1 100%; }
+}

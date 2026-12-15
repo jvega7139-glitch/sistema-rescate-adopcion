@@ -1,58 +1,35 @@
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Sistema de control de rescate y adopción de animales">
-    <title>Inicio | Rescate y Adopción</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sistema de control de rescate y adopción animal">
+  <title>Inicio | Rescate y Adopción</title>
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-
-    <header>
-        <h1>Sistema de Control de Rescate y Adopción</h1>
-        <p>Un espacio para proteger, rescatar y encontrar hogares para los animales.</p>
-
-        <nav aria-label="Navegación principal">
-            <ul>
-                <li><a href="index.html" aria-current="page">Inicio</a></li>
-                <li><a href="reportar.html">Reportar rescate</a></li>
-                <li><a href="rescates.html">Ver rescates</a></li>
-            </ul>
-        </nav>
-    </header>
-
-    <main>
-        <section>
-            <h2>Bienvenido al sistema</h2>
-            <p>
-                Este sistema permite registrar animales rescatados,
-                consultar los reportes y facilitar el seguimiento
-                de los procesos de rescate y adopción.
-            </p>
-        </section>
-
-        <section>
-            <h2>¿Qué puedes hacer?</h2>
-
-            <article>
-                <h3>Registrar un rescate</h3>
-                <p>Ingresa los datos del animal que necesita ayuda.</p>
-                <a href="reportar.html">Ir al formulario</a>
-            </article>
-
-            <article>
-                <h3>Consultar rescates</h3>
-                <p>Revisa la información de los animales reportados.</p>
-                <a href="rescates.html">Ver registros</a>
-            </article>
-        </section>
-    </main>
-
-    <footer>
-        <p>&copy; 2026 Sistema de Control de Rescate y Adopción.</p>
-    </footer>
-
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">RA</span><span>Rescate y Adopción<small>Sistema de control animal</small></span></a>
+      <nav aria-label="Navegación principal"><a href="index.html" aria-current="page">Inicio</a><a href="reportar.html">Reportar rescate</a><a href="rescates.html">Ver rescates</a></nav>
+    </div>
+  </header>
+  <main id="contenido" class="shell">
+    <section class="hero" aria-labelledby="bienvenida">
+      <div><span class="eyebrow">Proyecto de rescate animal</span><h1 id="bienvenida">Una nueva oportunidad para cada animal</h1><p>Registra animales rescatados, consulta los casos y conoce su situación durante el proceso de recuperación y adopción.</p><div class="actions"><a class="btn btn--primary" href="reportar.html">Registrar un rescate</a><a class="btn btn--light" href="rescates.html">Consultar rescates</a></div></div>
+      <div class="hero-aside"><span class="eyebrow">Biblioteca UI · Actividad 5</span><strong>04</strong><span>Registros demostrativos</span><hr><span>Una interfaz común para las tres páginas.</span></div>
+    </section>
+    <section class="section" aria-labelledby="casos"><div class="section-head"><div><span class="eyebrow">Componentes en uso</span><h2 id="casos">Animales registrados</h2></div><a href="rescates.html">Ver listado completo</a></div><div class="card-grid"><article class="animal-card"><div class="animal-top"><span class="animal-icon" aria-hidden="true">P</span><div><h3>Max</h3><p>Perro · 2 años</p></div></div><p class="location">Ubicación: Chone</p><span class="badge badge--warning">En recuperación</span></article>
+<article class="animal-card"><div class="animal-top"><span class="animal-icon" aria-hidden="true">G</span><div><h3>Luna</h3><p>Gato · 1 año</p></div></div><p class="location">Ubicación: Portoviejo</p><span class="badge badge--info">Disponible para adopción</span></article>
+<article class="animal-card"><div class="animal-top"><span class="animal-icon" aria-hidden="true">P</span><div><h3>Rocky</h3><p>Perro · 3 años</p></div></div><p class="location">Ubicación: Manta</p><span class="badge badge--success">Adoptado</span></article>
+<article class="animal-card"><div class="animal-top"><span class="animal-icon" aria-hidden="true">G</span><div><h3>Michi</h3><p>Gato · 6 meses</p></div></div><p class="location">Ubicación: Bahía</p><span class="badge badge--warning">En recuperación</span></article></div></section>
+    <section class="section" aria-labelledby="biblioteca"><span class="eyebrow">Design System</span><h2 id="biblioteca">Biblioteca de componentes</h2><p class="muted">Ejemplos reutilizables de color, interacción, formularios y etiquetas.</p>
+      <div class="panel"><h3>Paleta corporativa</h3><div class="swatches">
+      <div><i class="swatch primary"></i><strong>Primario</strong><small>#A84210</small></div><div><i class="swatch secondary"></i><strong>Secundario</strong><small>#203A59</small></div><div><i class="swatch success"></i><strong>Éxito</strong><small>#246746</small></div><div><i class="swatch error"></i><strong>Error</strong><small>#A6263A</small></div><div><i class="swatch warning"></i><strong>Advertencia</strong><small>#805400</small></div></div></div>
+      <div class="demo-grid"><div class="panel"><h3>Botones y formulario</h3><p class="muted">Demostración local: no envía datos reales.</p><form action="index.html" method="get"><label for="demo-nombre">Nombre del animal</label><input class="control" id="demo-nombre" name="animal" placeholder="Ej. Max" required><label for="demo-tipo">Tipo de animal</label><select class="control" id="demo-tipo" name="tipo" required><option value="">Seleccione</option><option>Perro</option><option>Gato</option><option>Otro</option></select><div class="actions"><button class="btn btn--primary" type="submit">Probar envío</button><a class="btn btn--secondary" href="reportar.html">Abrir formulario</a><button class="btn btn--danger" type="reset">Limpiar</button></div></form></div>
+      <div class="panel"><h3>Etiquetas de urgencia</h3><p>Ejemplos de clasificación; no representan diagnósticos de los animales registrados.</p><div class="badge-list"><p><span class="badge badge--high">Alta</span> Atención inmediata</p><p><span class="badge badge--medium">Media</span> Atención prioritaria</p><p><span class="badge badge--low">Baja</span> Seguimiento</p></div><h3>Etiquetas de estado</h3><div class="actions"><span class="badge badge--warning">En recuperación</span><span class="badge badge--info">Disponible para adopción</span><span class="badge badge--success">Adoptado</span></div></div></div>
+    </section></main>
+  <footer class="site-footer"><div class="shell">&copy; 2026 Sistema de Control de Rescate y Adopción.</div></footer>
 </body>
 </html>

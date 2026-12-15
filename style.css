@@ -92,11 +92,40 @@ th,td { padding: .75rem; border-bottom: 1px solid var(--border); }
 thead { background: var(--color-secondary); color: white; }
 tbody tr:nth-child(even) { background: #f0f4f8; }
 .site-footer { background: #e5ebf2; padding: 1.2rem 0; color: var(--color-secondary); }
-@media (max-width: 900px) { .card-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } }
-@media (max-width: 620px) {
-  .hero, .card-grid, .demo-grid, .form-grid { grid-template-columns: minmax(0,1fr); }
+
+/* Actividad 6: layout fluido, integración de los componentes existentes */
+.shell { width: min(1280px, calc(100% - clamp(1.5rem, 6vw, 5rem))); }
+main { padding-block: clamp(1rem, 3vw, 2.5rem) 3rem; }
+.header-inner { gap: 1rem 2rem; }
+nav a { display: block; min-height: 44px; }
+.hero { grid-template-columns: minmax(0, 1.8fr) minmax(0, 1fr); }
+.section { margin-top: clamp(1.25rem, 3vw, 2.5rem); }
+.metric-grid, .status-grid { display: grid; gap: 1rem; }
+.metric-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.status-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.metric { display: flex; flex-direction: column; align-items: flex-start; gap: .5rem; border-top: 4px solid var(--color-primary); }
+.metric strong { color: var(--color-secondary); font-size: clamp(1.8rem, 4vw, 2.6rem); line-height: 1; }
+.metric span { overflow-wrap: anywhere; }
+.report-layout { display: grid; grid-template-columns: minmax(0, 2.3fr) minmax(0, 1fr); align-items: start; gap: clamp(1rem, 2vw, 1.5rem); }
+.report-help { border-top: 4px solid var(--color-primary); }
+.report-help hr { border: 0; border-top: 1px solid var(--border); margin-block: 1rem; }
+.form-panel, .report-layout > *, .table-wrap { min-width: 0; }
+.control { max-width: 100%; }
+.badge-list p { flex-wrap: wrap; }
+.animal-top > div { min-width: 0; overflow-wrap: anywhere; }
+/* Tablet: redistribución en dos columnas y formulario sin barra lateral */
+@media (max-width: 1024px) {
+  .card-grid, .metric-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .report-layout { grid-template-columns: minmax(0,1fr); }
+  .header-inner { justify-content: center; }
+}
+/* Móvil: una columna, navegación y acciones verticales */
+@media (max-width: 640px) {
+  .hero, .card-grid, .demo-grid, .form-grid, .metric-grid, .status-grid { grid-template-columns: minmax(0,1fr); }
   .header-inner, nav { align-items: stretch; flex-direction: column; }
   .swatches { grid-template-columns: repeat(2,minmax(0,1fr)); }
-  .panel { padding: .9rem; }
+  .panel, .animal-card { padding: .9rem; }
+  fieldset { padding: .75rem; }
   .actions .btn { flex: 1 1 100%; }
+  .report-help .btn { width: 100%; }
 }

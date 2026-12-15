@@ -1,21 +1,209 @@
 <!DOCTYPE html>
 <html lang="es">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Sistema de control de rescate y adopción animal">
-  <title>Reportar rescate | Rescate y Adopción</title>
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-  <a class="skip" href="#contenido">Saltar al contenido</a>
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <meta content="Sistema de control de rescate y adopción animal" name="description"/>
+  <title>
+   Reportar rescate | Rescate y Adopción
+  </title>
+  <link href="style.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <a class="skip" href="#contenido">
+   Saltar al contenido
+  </a>
   <header class="site-header">
-    <div class="shell header-inner">
-      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">RA</span><span>Rescate y Adopción<small>Sistema de control animal</small></span></a>
-      <nav aria-label="Navegación principal"><a href="index.html">Inicio</a><a href="reportar.html" aria-current="page">Reportar rescate</a><a href="rescates.html">Ver rescates</a></nav>
-    </div>
+   <div class="shell header-inner">
+    <a class="brand" href="index.html">
+     <span aria-hidden="true" class="brand-mark">
+      RA
+     </span>
+     <span>
+      Rescate y Adopción
+      <small>
+       Sistema de control animal
+      </small>
+     </span>
+    </a>
+    <nav aria-label="Navegación principal">
+     <a href="index.html">
+      Inicio
+     </a>
+     <a aria-current="page" href="reportar.html">
+      Reportar rescate
+     </a>
+     <a href="rescates.html">
+      Ver rescates
+     </a>
+    </nav>
+   </div>
   </header>
-  <main id="contenido" class="shell"><section class="page-intro"><span class="eyebrow">Registro</span><h1>Registro de animales rescatados</h1><p>Complete los campos para reportar un animal rescatado. Utilice datos de prueba: este prototipo no almacena reportes.</p></section><section class="panel form-panel"><h2>Formulario de reporte</h2><form action="reportar.html" method="get"><fieldset><legend>Información del animal</legend><div class="form-grid"><div class="field"><label for="nombre">Nombre del animal</label><input class="control" id="nombre" name="nombre" type="text" maxlength="50" required></div><div class="field"><label for="tipo">Tipo de animal</label><select class="control" id="tipo" name="tipo" required><option value="">Seleccione una opción</option><option>Perro</option><option>Gato</option><option>Otro</option></select></div><div class="field"><label for="edad">Edad aproximada</label><input class="control" id="edad" name="edad" type="number" min="0" max="50" required></div><div class="field"><label for="estado">Estado del animal</label><select class="control" id="estado" name="estado" required><option value="">Seleccione una opción</option><option>Bueno</option><option>Herido</option><option>Delicado</option></select></div></div></fieldset><fieldset><legend>Información del rescate</legend><div class="form-grid"><div class="field"><label for="fecha">Fecha del rescate</label><input class="control" id="fecha" name="fecha" type="date"  required></div><div class="field"><label for="ubicacion">Lugar del rescate</label><input class="control" id="ubicacion" name="ubicacion" type="text" maxlength="100" required></div><div class="field"><label for="descripcion">Descripción del rescate</label><textarea class="control" id="descripcion" name="descripcion" rows="5" maxlength="500" required></textarea></div></div></fieldset><fieldset><legend>Datos de la persona que reporta</legend><div class="form-grid"><div class="field"><label for="reportante">Nombre completo</label><input class="control" id="reportante" name="reportante" type="text" maxlength="100" autocomplete="name" required></div><div class="field"><label for="telefono">Número de contacto</label><input class="control" id="telefono" name="telefono" type="tel" pattern="[0-9]{10}" title="Ingrese un número de 10 dígitos" autocomplete="tel" required></div><div class="field"><label for="correo">Correo electrónico</label><input class="control" id="correo" name="correo" type="email" autocomplete="email" required></div></div></fieldset><div class="actions"><button class="btn btn--primary" type="submit">Enviar reporte de prueba</button><a class="btn btn--secondary" href="rescates.html">Ver rescates</a><button class="btn btn--danger" type="reset">Limpiar formulario</button></div></form></section></main>
-  <footer class="site-footer"><div class="shell">&copy; 2026 Sistema de Control de Rescate y Adopción.</div></footer>
-</body>
+  <main class="shell" id="contenido">
+   <section class="page-intro">
+    <span class="eyebrow">
+     Registro
+    </span>
+    <h1>
+     Registro de animales rescatados
+    </h1>
+    <p>
+     Complete los campos para reportar un animal rescatado. Utilice datos de prueba: este prototipo no almacena reportes.
+    </p>
+   </section>
+   <div class="report-layout">
+    <section class="panel form-panel">
+     <h2>
+      Formulario de reporte
+     </h2>
+     <form action="reportar.html" method="get">
+      <fieldset>
+       <legend>
+        Información del animal
+       </legend>
+       <div class="form-grid">
+        <div class="field">
+         <label for="nombre">
+          Nombre del animal
+         </label>
+         <input class="control" id="nombre" maxlength="50" name="nombre" required="" type="text"/>
+        </div>
+        <div class="field">
+         <label for="tipo">
+          Tipo de animal
+         </label>
+         <select class="control" id="tipo" name="tipo" required="">
+          <option value="">
+           Seleccione una opción
+          </option>
+          <option>
+           Perro
+          </option>
+          <option>
+           Gato
+          </option>
+          <option>
+           Otro
+          </option>
+         </select>
+        </div>
+        <div class="field">
+         <label for="edad">
+          Edad aproximada
+         </label>
+         <input class="control" id="edad" max="50" min="0" name="edad" required="" type="number"/>
+        </div>
+        <div class="field">
+         <label for="estado">
+          Estado del animal
+         </label>
+         <select class="control" id="estado" name="estado" required="">
+          <option value="">
+           Seleccione una opción
+          </option>
+          <option>
+           Bueno
+          </option>
+          <option>
+           Herido
+          </option>
+          <option>
+           Delicado
+          </option>
+         </select>
+        </div>
+       </div>
+      </fieldset>
+      <fieldset>
+       <legend>
+        Información del rescate
+       </legend>
+       <div class="form-grid">
+        <div class="field">
+         <label for="fecha">
+          Fecha del rescate
+         </label>
+         <input class="control" id="fecha" name="fecha" required="" type="date"/>
+        </div>
+        <div class="field">
+         <label for="ubicacion">
+          Lugar del rescate
+         </label>
+         <input class="control" id="ubicacion" maxlength="100" name="ubicacion" required="" type="text"/>
+        </div>
+        <div class="field">
+         <label for="descripcion">
+          Descripción del rescate
+         </label>
+         <textarea class="control" id="descripcion" maxlength="500" name="descripcion" required="" rows="5"></textarea>
+        </div>
+       </div>
+      </fieldset>
+      <fieldset>
+       <legend>
+        Datos de la persona que reporta
+       </legend>
+       <div class="form-grid">
+        <div class="field">
+         <label for="reportante">
+          Nombre completo
+         </label>
+         <input autocomplete="name" class="control" id="reportante" maxlength="100" name="reportante" required="" type="text"/>
+        </div>
+        <div class="field">
+         <label for="telefono">
+          Número de contacto
+         </label>
+         <input autocomplete="tel" class="control" id="telefono" name="telefono" pattern="[0-9]{10}" required="" title="Ingrese un número de 10 dígitos" type="tel"/>
+        </div>
+        <div class="field">
+         <label for="correo">
+          Correo electrónico
+         </label>
+         <input autocomplete="email" class="control" id="correo" name="correo" required="" type="email"/>
+        </div>
+       </div>
+      </fieldset>
+      <div class="actions">
+       <button class="btn btn--primary" type="submit">
+        Enviar reporte de prueba
+       </button>
+       <a class="btn btn--secondary" href="rescates.html">
+        Ver rescates
+       </a>
+       <button class="btn btn--danger" type="reset">
+        Limpiar formulario
+       </button>
+      </div>
+     </form>
+    </section>
+    <aside aria-labelledby="orientacion" class="panel report-help">
+     <span class="eyebrow">
+      Orientación
+     </span>
+     <h2 id="orientacion">
+      Antes de registrar
+     </h2>
+     <p>
+      Identifica el animal y describe su condición. Completa el lugar y la fecha del rescate.
+     </p>
+     <hr/>
+     <h3>
+      Datos de prueba
+     </h3>
+     <p>
+      Esta versión es un prototipo estático; no envía ni guarda reportes.
+     </p>
+     <a class="btn btn--secondary" href="rescates.html">
+      Consultar registros
+     </a>
+    </aside>
+   </div>
+  </main>
+  <footer class="site-footer">
+   <div class="shell">
+    © 2026 Sistema de Control de Rescate y Adopción.
+   </div>
+  </footer>
+ </body>
 </html>

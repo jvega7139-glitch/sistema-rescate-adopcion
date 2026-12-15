@@ -35,4 +35,19 @@ Abrir `index.html` en el navegador; los enlaces llevan a `reportar.html` y `resc
 
 La regla universal `box-sizing: border-box` incluye el relleno y borde dentro del ancho. Los estados `:hover`, `:focus` y `:focus-visible` permiten identificar la interacción. Las etiquetas de formulario están vinculadas con `for` e `id`. La urgencia se demuestra separada del estado original para no asignar prioridades clínicas sin información.
 
-Las grillas se ajustan a 900 y 620 píxeles. La tabla se desplaza dentro de su propio contenedor en pantallas estrechas. El archivo `style.css` es compartido por las tres páginas.
+Las grillas de la actividad 6 se ajustan a 1024 y 640 píxeles. La tabla se desplaza dentro de su propio contenedor en pantallas estrechas. El archivo `style.css` es compartido por las tres páginas.
+
+## Actividad 6 — Diseño adaptable
+
+Se conserva el UI Kit y se integra en las tres páginas. La rama de trabajo es `feature/responsive-layout`.
+
+| Ancho | Dashboard y tarjetas | Formulario | Navegación |
+|---|---|---|---|
+| Mayor que 1024 px | 4 columnas | 2 columnas y panel lateral | Horizontal flexible |
+| 641 a 1024 px | 2 columnas | 2 columnas, panel debajo | Flexible |
+| Hasta 640 px | 1 columna | 1 columna | Vertical |
+
+CSS Grid organiza indicadores, tarjetas y formulario; Flexbox alinea navegación, botones y contenidos de los indicadores. `clamp()` ajusta márgenes y tamaños de manera fluida. `minmax(0,1fr)` permite reducir las columnas sin que su contenido fuerce el ancho. La tabla conserva su estructura semántica y se desplaza dentro de `.table-wrap`. Las tres páginas incluyen `viewport` y enlazan `style.css`.
+
+### Comprobación manual
+Abrir las tres páginas en el navegador. Pulsar F12 y Ctrl+Shift+M; comprobar 1440×900, 768×1024 y 375×667. Revisar navegación, reorganización de grillas, campos y desplazamiento de la tabla. Usar datos de prueba. No hay almacenamiento real.
